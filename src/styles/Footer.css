@@ -1,0 +1,75 @@
+.footer {
+  color: #000000;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.footer-about {
+  flex: 1;
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links, .footer-blogs {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links h3, .footer-blogs h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-links ul, .footer-blogs ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li, .footer-blogs li {
+  margin-bottom: 10px;
+}
+
+.footer-links a, .footer-blogs a {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover, .footer-blogs a:hover {
+  color: #2e8bff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-about, .footer-links, .footer-blogs {
+    flex: unset;
+    min-width: unset;
+  }
+}

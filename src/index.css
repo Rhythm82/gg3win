@@ -1,0 +1,271 @@
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 10%;
+  background: #f9f9ff;
+}
+
+.hero-center h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #111;
+  animation: fadeInDown 1.2s ease;
+}
+
+.hero-center p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 25px;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #2e8bff;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.hero-btn:hover {
+  background: #1d6edb;
+  transform: scale(1.05);
+}
+
+/* Gift Code Section */
+.gift-code {
+  margin-top: 40px;
+  background: #f3f4ff;
+  padding: 30px;
+  border-radius: 12px;
+  animation: fadeInUp 1.5s ease;
+}
+
+.gift-code h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #222;
+}
+
+.gift-code table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto 20px;
+}
+
+.gift-code td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.login-btn {
+  background: #6a5acd;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #5840c9;
+  transform: scale(1.05);
+}
+
+/* Image + Text Section */
+.image-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 70px 10%;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.image-col {
+  flex: 1;
+  text-align: center;
+  animation: fadeInLeft 1.2s ease;
+}
+
+.image-col img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.text-col {
+  flex: 1;
+  animation: fadeInRight 1.2s ease;
+}
+
+.text-col h2 {
+  font-size: 28px;
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.text-col p {
+  margin-bottom: 14px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Objective Section */
+.objective {
+  background: #f9f9ff;
+  padding: 60px 10%;
+}
+
+.objective h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.objective ul {
+  list-style: none;
+  padding: 0;
+}
+
+.objective ul li {
+  margin-bottom: 12px;
+  color: #444;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.objective ul li:hover {
+  transform: translateX(8px);
+  color: #2e8bff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .image-text {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-col {
+    margin-top: 20px;
+  }
+
+  .text-col h2 {
+    font-size: 22px;
+  }
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.features {
+  padding: 70px 10%;
+  background: #fff;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background: #f9f9ff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.feature-card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Hover Glow */
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(46, 139, 255, 0.6);
+  background: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 5%;
+  }
+
+  .hero-center h1 {
+    font-size: 26px;
+  }
+
+  .gift-code table td {
+    font-size: 14px;
+  }
+}
