@@ -1,61 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="\public\hero.png" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta
-      name="description"
-      content="Join GG3win, the ultimate online gaming platform where players earn rewards, gifts, and real money. Start playing today!"
-    />
-    <meta
-      name="keywords"
-      content="GG3win, gg3win, online gaming, earn money, rewards, gaming platform, best earning app"
-    />
-    <meta name="author" content="GG3win" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/hero.png" />
 
-    <!-- Open Graph (FB/WhatsApp) -->
-    <meta property="og:title" content="GG3win - Play & Earn Rewards" />
-    <meta
-      property="og:description"
-      content="Play and earn with GG3win. The best gaming platform to win money, gifts, and prizes online."
-    />
-    <meta property="og:image" content="%PUBLIC_URL%/images/gg3win-banner.png" />
-    <meta property="og:url" content="https://www.gg3win.in" />
-    <meta property="og:url" content="https://www.gg3win.org" />
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Join GG3win, the ultimate online gaming platform where players earn rewards, gifts, and real money. Start playing today!" />
+  <meta name="author" content="GG3win" />
 
-    <meta property="og:type" content="website" />
+  <!-- Open Graph (Facebook / WhatsApp) -->
+  <meta property="og:title" content="GG3win - Play & Earn Rewards" />
+  <meta property="og:description" content="Play and earn with GG3win. The best gaming platform to win money, gifts, and prizes online." />
+  <meta property="og:url" content="https://www.gg3win.org/" />
+  <meta property="og:type" content="website" />
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="GG3win - Play & Earn" />
-    <meta
-      name="twitter:description"
-      content="Join GG3win today to enjoy online games and earn rewards, gifts, and cash prizes."
-    />
-    <meta
-      name="twitter:image"
-      content="\public\hero.png"
-    />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GG3win - Play & Earn" />
+  <meta name="twitter:description" content="Join GG3win today to enjoy online games and earn rewards, gifts, and cash prizes." />
 
-    <!-- Canonical -->
-    <link rel="canonical" href="https://www.gg3win.in/" />
+  <!-- Canonical -->
+  <link rel="canonical" href="https://www.gg3win.org/" />
 
-    <!-- Schema JSON-LD -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "GG3win",
-        "url": "https://www.gg3win.in",
-        "logo": "https://www.gg3win.com/logo.png",
-        "description": "GG3win is an online gaming and earning platform where players win rewards, gifts, and money."
-      }
-    </script>
+  <!-- Schema JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "GG3win",
+    "url": "https://www.gg3win.in",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.gg3win.in/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
 
-    <title>GG3win | Best Online Gaming & Earning Platform</title>
-  </head>
+  <title>GG3win | Best Online Gaming & Earning Platform</title>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
