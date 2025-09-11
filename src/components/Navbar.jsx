@@ -1,6 +1,6 @@
 import React from "react";
 import "../styles/Navbar.css";
-import logo from "../public/logo.png";
+import logo from "../../public/logo.png";
 
 const Navbar = () => {
   return (
