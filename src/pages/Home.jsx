@@ -9,6 +9,7 @@ import image5 from "../../public/image5.png";
 import image6 from "../../public/image6.png";
 import image7 from "../../public/image7.png";
 import image8 from "../../public/image8.png";
+import heroImg from "../../public/hero.png";
 
 const Home = () => {
 
@@ -105,7 +106,7 @@ const Home = () => {
                 {/* Image + Text Section */}
                 <section className="image-text">
                     <div className="image-col">
-                        <img src="/public/hero.png" alt="GG3win Games Info" />
+                        <img src={heroImg} alt="GG3win Games Info" />
                     </div>
                     <div className="text-col">
                         <h2>
