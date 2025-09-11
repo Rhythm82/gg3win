@@ -1,12 +1,13 @@
 import React from "react";
 import "../styles/Footer.css";
+import logo from "../../public/logo.png";
 
 const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-top">
         <div className="footer-about">
-          <img src="/public/logo.png" alt="gg3win Logo" className="footer-logo" />
+          <img src={logo} alt="gg3win Logo" className="footer-logo" />
           <p>
             gg3win Game is an online gaming platform that offers a variety of
             skill-based and entertainment-focused games for users looking to
